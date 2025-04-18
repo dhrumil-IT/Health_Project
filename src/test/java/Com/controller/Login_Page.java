@@ -12,7 +12,6 @@ public class Login_Page {
 			Thread.sleep(2000);
 			System.out.println("Appoitment button succesfully click!");
 		} catch (InterruptedException e) {
-			// TODO Auto-generated catch block
 			e.printStackTrace();
 			System.err.print("Appoitment button does not succesfully click");
 		}
@@ -26,7 +25,6 @@ public class Login_Page {
 			Thread.sleep(2000);
 			System.out.println("Username enter succesfully!");
 		} catch (InterruptedException e) {
-			// TODO Auto-generated catch block
 			e.printStackTrace();
 			System.err.print("Username does not enter succesfully");
 		}
@@ -40,7 +38,7 @@ public class Login_Page {
 			Thread.sleep(2000);
 			System.out.println("Password enter succesfully!");
 		} catch (InterruptedException e) {
-			// TODO Auto-generated catch block
+			
 			e.printStackTrace();
 			System.err.print("Password does not enter succesfully");
 		}
@@ -53,7 +51,6 @@ public class Login_Page {
 			Thread.sleep(2000);
 			System.out.println("Login button click succesfully!");
 		} catch (InterruptedException e) {
-			// TODO Auto-generated catch block
 			e.printStackTrace();
 			System.err.print("Login button does not click succesfully");
 		}
