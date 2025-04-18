@@ -109,5 +109,20 @@ public class MakeAppointment_Page {
 		System.out.println("Comment: " + comment.getText());
 
 	}
+	
+	public void Go_to_Homepage_button(WebDriver driver) {
+
+		try {
+			driver.findElement(By.xpath("//a[text()='Go to Homepage']")).click();
+			Thread.sleep(2000);
+			System.out.println("Go to Homepage button click succesfully!");
+		} catch (InterruptedException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+			System.err.print("Go to Homepage button is not click succesfully!");
+
+		}
+
+	}
 
 }
