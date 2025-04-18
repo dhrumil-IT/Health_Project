@@ -113,7 +113,7 @@ public class MakeAppointment_Page {
 	public void Go_to_Homepage_button(WebDriver driver) {
 
 		try {
-			driver.findElement(By.xpath("//a[text()='Go to Homepage']")).click();
+			driver.findElement(By.xpath("//a[normalize-space()='Go to Homepage']")).click();
 			Thread.sleep(2000);
 			System.out.println("Go to Homepage button click succesfully!");
 		} catch (InterruptedException e) {
