@@ -8,6 +8,7 @@ import org.testng.annotations.Test;
 import Com.browser.Browser_setup;
 import Com.controller.Email_address;
 import Com.controller.History_Page;
+import Com.controller.Log_out;
 import Com.controller.Login_Page;
 import Com.controller.MakeAppointment_Page;
 import Com.controller.Profile_Page;
@@ -22,6 +23,7 @@ public class Test_cases {
 	Profile_Page pp = null;
 	Email_address ea = null;
 	Social_media sm = null;
+	Log_out lo = null;
 
 	@BeforeTest
 	public void befortest() throws InterruptedException {
@@ -31,6 +33,7 @@ public class Test_cases {
 		pp = new Profile_Page();
 		ea = new Email_address();
         sm=  new Social_media ();
+        lo = new Log_out();
 		driver = new Browser_setup().loadDriver("Chrome",
 				"https://katalon-demo-cura.herokuapp.com/index.php#appointment");
 		driver.manage().window().maximize();
@@ -82,9 +85,9 @@ public class Test_cases {
 		pp.Profile_option(driver);
 	}
 
-	@Test(priority = 6, description = "Email address")
+	@Test(priority = 7, description = "Email address")
 
-	public void test6() {
+	public void test7() {
 		
 		ea.Email_address(driver);
 	}
@@ -96,6 +99,11 @@ public class Test_cases {
 		sm.Twitter(driver);
 		sm.Net(driver);
 		
+	}
+	@Test(priority = 6, description = "Email address")
+
+	public void test6() {
+		lo.Logout_button(driver);
 	}
 
 	@AfterTest
