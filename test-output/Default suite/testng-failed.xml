@@ -5,8 +5,13 @@
     <classes>
       <class name="Com.Test.Test_cases">
         <methods>
+          <include name="aftertest"/>
+          <include name="test4"/>
           <include name="test2"/>
+          <include name="test5"/>
           <include name="befortest"/>
+          <include name="test3"/>
+          <include name="test6"/>
         </methods>
       </class> <!-- Com.Test.Test_cases -->
     </classes>

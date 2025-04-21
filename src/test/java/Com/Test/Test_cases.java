@@ -6,9 +6,12 @@ import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
 import Com.browser.Browser_setup;
+import Com.controller.Email_address;
 import Com.controller.History_Page;
 import Com.controller.Login_Page;
 import Com.controller.MakeAppointment_Page;
+import Com.controller.Profile_Page;
+import Com.controller.Social_media;
 
 public class Test_cases {
 
@@ -16,12 +19,18 @@ public class Test_cases {
 	Login_Page lp = null;
 	MakeAppointment_Page mp = null;
 	History_Page hp = null;
+	Profile_Page pp = null;
+	Email_address ea = null;
+	Social_media sm = null;
 
 	@BeforeTest
 	public void befortest() throws InterruptedException {
 		lp = new Login_Page();
 		mp = new MakeAppointment_Page();
 		hp = new History_Page();
+		pp = new Profile_Page();
+		ea = new Email_address();
+        sm=  new Social_media ();
 		driver = new Browser_setup().loadDriver("Chrome",
 				"https://katalon-demo-cura.herokuapp.com/index.php#appointment");
 		driver.manage().window().maximize();
@@ -53,24 +62,44 @@ public class Test_cases {
 		mp.Go_to_Homepage_button(driver);
 
 	}
-	
+
 	@Test(priority = 3, description = "History Page")
 
 	public void test3() {
-		
+
 		hp.Hamburg_icon(driver);
+		hp.Histoy_option(driver);
+		hp.Appointment_Confirmation_Facility(driver);
+		hp.Go_to_Homepage_button(driver);
 	}
 	
+	
+	@Test(priority = 4, description = "Profile Page")
 
-	
-	
-	
-	
-	
-	
+	public void test4() {
+		
+		pp.Hamburg_icon(driver);
+		pp.Profile_option(driver);
+	}
+
+	@Test(priority = 6, description = "Email address")
+
+	public void test6() {
+		
+		ea.Email_address(driver);
+	}
+	@Test(priority = 5, description = "Social Media")
+
+	public void test5() {
+		
+		sm.Facebook(driver);
+		sm.Twitter(driver);
+		sm.Net(driver);
+		
+	}
+
 	@AfterTest
-	public void aftertest()
-	{
+	public void aftertest() {
 		driver.manage().deleteAllCookies();
 		driver.close();
 	}
