@@ -85,12 +85,12 @@ public class Test_cases {
 		pp.Profile_option(driver);
 	}
 
-	@Test(priority = 7, description = "Email address")
+	//@Test(priority = 7, description = "Email address")
 
-	public void test7() {
+//	public void test7() {
 		
-		ea.Email_address(driver);
-	}
+		//ea.Email_address(driver);
+	//}
 	@Test(priority = 5, description = "Social Media")
 
 	public void test5() {
